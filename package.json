@@ -1,0 +1,9 @@
+{
+  "name": "dsa-problem-solving",
+  "version": "1.0.0",
+  "description": "DSA coding practice",
+  "main": "index.js",
+  "scripts": {
+    "readme": "node scripts/update-readme.mjs"
+  }
+}
