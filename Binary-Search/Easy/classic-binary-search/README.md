@@ -1,8 +1,8 @@
 # Problem 001 - Classic Binary Search
 
-Difficulty: Easy
-Topic: Binary Search
-Status: In Progress
+- 🟢 **Difficulty:** Easy
+- 📚 **Topic:** Binary Search
+- ✅ **Status:** Completed
 
 ## Problem
 
@@ -31,3 +31,5 @@ Output: -1
 ## My Approach
 
 ## Mistakes / Learnings
+
+learned the new formula to find the mid of an array
